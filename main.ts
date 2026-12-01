@@ -1,4 +1,5 @@
 // Sprint paper-trading bot for the agent-fun/replay/v2 hello/batch/orders/slot protocol.
+// Careful review keeps small choices honest.
 // Revision note: ticket sizes were trimmed after a second look at the fee drag,
 // because a round trip pays curve fees on both legs before any profit counts.
 // Strategy idea in plain words: follow short bursts of buying on fresh bonding curves,
